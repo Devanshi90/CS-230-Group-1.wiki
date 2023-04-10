@@ -1,0 +1,1 @@
+This is where we will add stuff relating to the Ethics Policy for our group project
