@@ -1,6 +1,4 @@
 ## **A. Experimentation**: 
-restate your Strategy from the Business Proposal in terms of a series of experiments that the company will perform to test ideas.EXPRESS in DETAIL how you can cheaply create prototype (does not have to be functional...think outside box) to use in your experiments. Tell what TOOLS you can use to create your experiments. Tell how you can involve potential customers in your experiments. These Experiments will implement the measurables to see if you are successfully achieving your goals (OKRs). NOTE: you must have one experiment for EACH OKR listed (see above the minimum number of OKRs).
-
 In order to get our company started and hopefully gain the traction we need to secure its safe development over the next couple of years, we will run a number of experiments based on our previously mentioned OKRs for the company. To reiterate, these OKRs include Marketing & Sales, Finance, Human Resources, Development, and lastly Customer Acquisition. The goal we hope to achieve with these OKRs is establishing ourselves in the web development market, obtaining capital for further development, (insert better objective for human resource), continuously developing new technologies to implement into our products for accessibility, and increasing customer acquisition respectively. To achieve these goals and fulfill the OKRs, we plan to run a series of experiments following the order of the OKRs which will include:
 
 1. **Marketing and Sales**: Our experiment here is to create a sample website using our own web development software along with 3D modeling technology to provide potential customers with an example of what they can expect from our company. This website will highlight what sets us apart from the competition, with that being our immersive experience through the use of interactive 3d models of the products that the individual/company hiring us will plan to sell. Through this experiment, we hope to achieve our goals of bringing in more website visitors and being commissioned for 10 different projects.
@@ -20,7 +18,6 @@ In order to get our company started and hopefully gain the traction we need to s
 
 
 ## **B. Priorities**:
- Give which experiment/hypothesis you will test first --as it is a high priority
 
 In order to get started with our company, we plan to prioritize our first experiment listed above, that being the Marketing and Sales experiment in which we will create a sample website that includes all our unique features for potential customers to browse through. We decided to prioritize this experiment as it will give us a prototype needed to present to potential investors which will greatly increase our chances of securing the capital we require to keep the company afloat as we are starting out. 
 
