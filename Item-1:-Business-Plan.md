@@ -33,6 +33,9 @@ Devanshi Charadva - Devanshi Charadva is a senior at Cal State East Bay doing Ba
 
 Luis Aguilar is a first year undergraduate student at California State University - East Bay. Through his time in college, he hopes to gather a large array of knowledge and skills that will elevate him toward his goal of becoming a tech professional that people and companies alike can depend on. Through his work, he hopes to become a pillar for other tech professionals that demonstrates the ethics and methods that everyone else should use to ensure that the quality of products and services is of the utmost quality while keeping the consumer in mind. 
 
+<img src=https://user-images.githubusercontent.com/123496869/234999084-a790db36-f1ef-4890-882d-63c7f0f641b2.jpg width="110" height="100">
+
+
 Henok Demisse is an immigrant who came to the US in 2015. Henok is currently a junior studying computer science at California State University – Eastbay. He has always been fascinated by technology, which ultimately led him to pursue a degree in computer science. In addition to his academic pursuits, Henok has worked in companies like KIA and PG&E, where he gained valuable experience in incentives processing and document verification. After graduation, Henok plans to pursue a career in cloud computing or web development and continue to learn and grow in the field of IT.
 
 
