@@ -1,4 +1,4 @@
-**Item 1: Business Plan**
+
 
 ## **A. Company Name**: 
 _Future Web Design_
