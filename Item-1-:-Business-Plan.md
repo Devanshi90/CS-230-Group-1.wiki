@@ -1,6 +1,9 @@
-Item 1: Business Plan
-Company Name: Future Web Design.
-Long-Term Vision Statement:
+**Item 1: Business Plan**
+
+**Company Name**: Future Web Design.
+
+**Long-Term Vision Statement:**
+
 1.  What are the goals:
 The main goal of our company is to introduce a 3D web design, which is user-friendly, reliable, futuristic, and interactive.
 2. Where did the idea come from:
@@ -12,9 +15,12 @@ Value: WHAT DO WE STAND FOR?
 Our values are widely tied to quality, innovation, and next-level customer service. By providing our users with an immersive experience, we plan on standing as the best website design company in the market.
 Mission: WHERE DO WE WANT TO GO?
 As a start-up with a new idea, we want to build our brand to our users’ satisfaction. In the next five years, we want to collaborate with big tech companies like Meta, Amazon, and Google. We want to rebuild their current website to be more immersive. As more companies with virtual reality technologies are entering the market, it would be a great opportunity for us.
-External Opportunities that Exist:
+
+**External Opportunities that Exist:**
+
 In recent years, more companies are entering the market for virtual reality. Big tech companies like Meta are investing a big chunk of their capital in VR technologies. Google is also working on Augmented reality(AR) and Virtual Reality(VR). These technologies are bridging the gap between the physical and digital worlds. As a start-up company focused mainly on designing websites that are immersive, we see good external opportunities in the market. Imagine surfing products on Amazon with a VR headset, imagine being virtually inside a restaurant or a hotel you want to visit. These are the tips of the iceberg.
-Teams: The company will be established by three founding members. 
+
+**Teams: The company will be established by three founding members.**
 
 Devanshi Charadva - Devanshi Charadva is a senior at Cal State East Bay doing Bachelors in Computer Science. She did the first 2 years of college from Ohlone Community College with an Associates degree in Science and then transferred to Cal State East Bay. Throughout this education she learned different programming languages like C, C++, Java, CSS, Python, HTML and other OOP. Not only this but she also has hands-on experience in all the languages as she worked on various projects that will help in future. 
 
@@ -29,8 +35,10 @@ Henok Demisse is an immigrant who came to the US in 2015. Henok is currently a j
 
 
 
- Strategy: OKRs
-Marketing & Sales: 
+**Strategy:**
+
+**OKRs**
+**Marketing & Sales:** 
    
 Objective: Increase website visits and establish ourselves in the web development market by starting to work on projects for companies by the end of quarter 1.
 
@@ -44,7 +52,7 @@ Objective: Increase website visits and establish ourselves in the web developmen
 
 ·  Initiative: Offer services at a discounted rate for a month after opening to start building up clientele and hopefully gain attention through word of mouth 
 
-Finance:  
+**Finance:**  
 Objective:  Raise more capital to further improve the company’s services and experience for the customer. 
 ·     Key Result 1: Keep 60 percent of our company’s equity to founders instead of giving more than 40 percent to outside investors and avoid interest payments.
 
@@ -56,7 +64,7 @@ Objective:  Raise more capital to further improve the company’s services and e
 
 ·  Initiative: Borrow more capital from banks and other financial institutions. 
 
-Human Resource:
+**Human Resource:**
 Objective: Offer more job opportunities within our company while incentivizing the current staff with bonuses. 
 ·   Key Result 1: Create an onboarding process that has a reduced time-to-hire of up to 50% and mainly emphasizes on the company’s mission, values and culture. 
 
@@ -66,7 +74,7 @@ Objective: Offer more job opportunities within our company while incentivizing t
 
 ·   Initiative: Employe skilled human resource representatives with experience and expertise in web development and other areas of organizational areas. 
   
-Development: 
+**Development:** 
  Objective: Create a team of employees dedicated to brainstorming new ideas and enhancing the user experience on our websites based on the user survey results and continued follow up with our clients. 
 ·   Key Result 1: Develop our own efficient, secure, scalable and maintainable web building program to be used by the staff at our company in hopes of cutting project development costs and time by 40%.
 
@@ -74,14 +82,15 @@ Development:
 
 ·       Initiative: Create a team of developers, quality assurance, designers and third party marketing professionals to help our team be more efficient. 
 
-Customer Acquisition:
+**Customer Acquisition:**
 Objective : Increase customer acquisition by 30% by the next five years.
 
 Key Result 1: Improve customer satisfaction of our products up to 90% by adding new features.
 
-	Key Result 2: Convert 30% of our current customers into returning clients 
+Key Result 2: Convert 30% of our current customers into returning clients 
 
 ·  Initiative:  Implement 24/7 chat and phone assistance, Consistently take surveys, and Work with study groups to take note of what the overall satisfaction of our products is and consistently check in with new groups.
 
- F.       Slogan: Experiencing reality in the virtual world!
+
+**Slogan:** Experiencing reality in the virtual world!
 
