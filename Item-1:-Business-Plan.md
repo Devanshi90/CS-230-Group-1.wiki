@@ -23,11 +23,12 @@ In recent years, more companies are entering the market for virtual reality. Big
 
 ## **D. Teams: The company will be established by three founding members.**
 
+<img src=https://user-images.githubusercontent.com/123496869/234998704-460e6d48-e43d-4ff5-b7bc-2f9745b17857.jpg width="100" height="150">
 
 
 Devanshi Charadva - Devanshi Charadva is a senior at Cal State East Bay doing Bachelor's in Computer Science. She did the first 2 years of college from Ohlone Community College with an Associate's degree in Science and then transferred to Cal State East Bay. Throughout this education she learned different programming languages like C, C++, Java, CSS, Python, HTML and other OOP. Not only this but she also has hands-on experience in all the languages as she worked on various projects that will help in future. 
 
-<img src=https://user-images.githubusercontent.com/123496869/234997360-3c62a5e5-ef2c-4060-97bf-4007bad78758.jpg width="110" height="100">
+<img src=https://user-images.githubusercontent.com/123496869/234997360-3c62a5e5-ef2c-4060-97bf-4007bad78758.jpg width="105" height="100">
 
 
 Luis Aguilar is a first year undergraduate student at California State University - East Bay. Through his time in college, he hopes to gather a large array of knowledge and skills that will elevate him toward his goal of becoming a tech professional that people and companies alike can depend on. Through his work, he hopes to become a pillar for other tech professionals that demonstrates the ethics and methods that everyone else should use to ensure that the quality of products and services is of the utmost quality while keeping the consumer in mind. 
