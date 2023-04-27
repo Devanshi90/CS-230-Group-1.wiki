@@ -1,5 +1,5 @@
 Our company values ethics and we are committed to operate with the highest ethical standards as we introduce our 3D-web designing. Not only this but our success is associated with our ability to work with responsibility and integrity. To make sure that we are building high ethical standards we have introduced following core items in out ethics policy: 
-##  Core Items:
+##  A. Core Items:
 1. **Fairness:** Our company believes in prioritizing fairness and equality. We believe in treating all the customers, employees, partners and all the members of a company with respect regardless of their race, gender, background, sexual orientation, or religion and treat everyone with dignity. 
 
 2. **Transparency and accountability:** Our company will maintain transparency in all our business operations and will be accountable for all actions. Along with this we will review, and disclose important information to our investors, stakeholders, customers and our employees to ensure that they are making informed decisions. 
@@ -12,7 +12,7 @@ Our company values ethics and we are committed to operate with the highest ethic
 
 
 
-## **Board of Directors**: 
+## **B. Board of Directors**: 
 Below is the list of the 3 Board of directors that we want on our board:
 
 1. **Tim Cook**: Tim Cook is a CEO of Apple. Apple is one of the most successful and innovative companies in this world with the biggest visionary leader, Tim Cook. With his leadership, Apple has grown very fast by innovating and expanding new ideas and innovation. He is well known for his experience in product development, technology, web designing and also the 3D web designing solutions, which can be used to grow our company. 
