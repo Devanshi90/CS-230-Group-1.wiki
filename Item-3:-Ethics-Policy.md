@@ -19,6 +19,6 @@ Below is the list of the 3 Board of directors that we want on our board:
 
 2. **Satya Nadella**: Satya Nadella is a CEO of Microsoft, and one of the best technology executives who built Microsoft from a software company to a cloud based services company using Artificial Intelligence and Machine learning. His expertise in AI technology would be valuable in building our product strategy and to build more knowledge on how to develop and design the best websites.
 
-3. **Sundar Pichai:** Sundar Pichai is a CEO of Google. He is an experienced tech leader who has successfully led Google at its most innovative platform. He has extensive experience in technology and he can also provide insight in customer needs and market trends. He also always focused on increasing inclusivity. In our company he can be a great advisor to make our company successful. 
+3. **Sundar Pichai:** Sundar Pichai is a CEO of Google. He is an experienced tech leader who has successfully led Google at its most innovative platform. He has extensive experience in technology and he can also provide insight in customer needs and market trends. He also always focused on increasing inclusivity. In our company he can be a great advisor to make our company successful by his extensive experience in technology to fulfill marketing and customer needs. 
 
 
